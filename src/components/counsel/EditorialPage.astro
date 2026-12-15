@@ -1,9 +1,10 @@
 ---
 // Image-free page with a masthead, so content starts near the top on phones.
-const { title } = Astro.props as { title: string };
+// Centered pages stack a short title and intro on the page's axis.
+const { title, centered = false } = Astro.props as { title: string; centered?: boolean };
 ---
 
-<div class="editorial-page">
+<div class:list={["editorial-page", { "editorial-centered": centered }]}>
   <header class="wrap editorial-masthead">
     <h1 set:html={title} />
     <slot name="intro" />

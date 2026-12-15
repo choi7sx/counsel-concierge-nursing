@@ -733,6 +733,16 @@ h3,
 .editorial-intro { max-width: 720px; margin-top: var(--space-6); color: var(--muted); }
 .editorial-intro p { margin: 0; }
 .editorial-content { padding-bottom: var(--section-space); }
+/* Centered editorial pages (reviews, investment guides): title and intro wrap
+   to a couple of balanced lines on the page's center axis. */
+.editorial-centered .editorial-masthead { text-align: center; }
+.editorial-centered .editorial-masthead h1 { max-width: 22ch; margin-inline: auto; text-wrap: balance; }
+.editorial-centered .editorial-intro { max-width: 640px; margin-inline: auto; text-wrap: pretty; }
+.editorial-centered .review-links,
+.editorial-centered .review-testimonial { margin-inline: auto; }
+.editorial-centered .review-testimonial .consultation-hint { text-align: center; }
+.editorial-centered .pricing-closing { max-width: 720px; margin-inline: auto; text-align: center; text-wrap: pretty; }
+.editorial-centered .pricing-actions { justify-content: center; }
 .button-outline { background: transparent; color: var(--primary); }
 .button-outline:hover { background: var(--sand); }
 .review-links {
@@ -800,15 +810,13 @@ h3,
 }
 .price-detail p { margin: var(--space-1) 0 0; color: var(--muted); font-size: var(--text-ui); line-height: 1.5; }
 .pricing-card-wide { grid-column: 1 / -1; }
-.pricing-card-wide .pricing-note { max-width: 720px; }
 .pricing-card-wide .price-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   column-gap: var(--space-8);
 }
 .pricing-card-wide .price-list li:last-child { padding-bottom: var(--space-3); }
-.pricing-card-wide .price-list li:only-child { max-width: 720px; }
-.pricing-closing { max-width: 720px; margin-top: var(--space-8); color: var(--muted); }
+.pricing-closing { margin-top: var(--space-8); color: var(--muted); }
 .pricing-closing p { margin: 0; }
 .pricing-actions {
   display: flex;
@@ -819,7 +827,7 @@ h3,
 }
 @media (max-width: 760px) {
   .pricing-grid { grid-template-columns: minmax(0, 1fr); }
-  .review-links { max-width: none; }
+  .review-links, .review-testimonial { max-width: none; }
   .pricing-actions .button { width: 100%; }
 }
 .site-header.header-editorial:not(.is-scrolled):not(.is-menu-open) {
