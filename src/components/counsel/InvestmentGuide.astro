@@ -15,7 +15,7 @@ const actions = page.path === "/care-transitions-investment-guide"
   : { consultation: "Schedule Pre-Op Consultation", service: links.postop, serviceLabel: "About post-operative recovery care" };
 ---
 
-<EditorialPage title={`${heading}.`}>
+<EditorialPage title={`${heading}.`} centered>
   <div slot="intro" class="lead editorial-intro" set:html={intro.html!.replace(/<h2>.*?<\/h2>/, "")} />
   <section class="wrap editorial-content pricing-content">
     <div class="pricing-grid">

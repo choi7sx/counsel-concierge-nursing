@@ -11,7 +11,7 @@ const testimonialLabel = testimonial.html!.match(/<h2>(.*?)<\/h2>/)![1];
 const testimonialNote = testimonial.html!.replace(/<h2>.*?<\/h2>/, "");
 ---
 
-<EditorialPage title={`${heading}.`}>
+<EditorialPage title={`${heading}.`} centered>
   <div slot="intro" class="lead editorial-intro" set:html={intro.html!.replace(/<h2>.*?<\/h2>/, "")} />
   <section class="wrap editorial-content">
     <ul class="review-links">
